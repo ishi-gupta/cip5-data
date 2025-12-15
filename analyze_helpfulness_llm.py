@@ -1,9 +1,17 @@
 from openai import OpenAI
 import json
 import random
+import os
 from pathlib import Path
+from dotenv import load_dotenv
 
-# Put your API key here
+# Load environment variables from .env file
+load_dotenv()
+
+# Get API key from environment variable
+API_KEY = os.getenv("OPENAI_API_KEY")
+if not API_KEY:
+    raise ValueError("OPENAI_API_KEY not found in environment variables. Please check your .env file.")
 
 
 def _truncate(text, max_chars):
