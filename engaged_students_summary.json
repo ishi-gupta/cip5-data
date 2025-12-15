@@ -1,0 +1,2252 @@
+{
+  "02VjKQuGoyQnrMqvJHQHkFRxMSF3": {
+    "total_messages": 36,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 18.0
+  },
+  "03xyOP7q6gZ8qMYRylCEwLLEGQ12": {
+    "total_messages": 64,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 64,
+    "average_messages_per_project": 64.0
+  },
+  "0AZKulzTQpNV3xTfbpJy04NE0Wk1": {
+    "total_messages": 176,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 174,
+    "average_messages_per_project": 88.0
+  },
+  "0ChnOOnCtJS1ppr7AZnecs1OjmH3": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "0K2SGEaqi4eDcZeRVFEfdJBTlHl2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "0crFkahQG4MCabTHv00PzZ4Cfgv1": {
+    "total_messages": 48,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 48.0
+  },
+  "14L01m7J5RRltS3xHmGtC89JWzy2": {
+    "total_messages": 44,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 44,
+    "average_messages_per_project": 44.0
+  },
+  "1ex8cj2VF3evoVmXRqyyhQ0uscv2": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "39IcBsNIUUglYqCEWnHIyMkiwVk1": {
+    "total_messages": 108,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 66,
+    "average_messages_per_project": 54.0
+  },
+  "39p4ErrvPuUSKXn9GuUCNnSSRYn1": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "3ALOhVdHHge9WVnxdUk6vcUusJi2": {
+    "total_messages": 64,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 64,
+    "average_messages_per_project": 64.0
+  },
+  "3DrFpULFjIeccDyoRDPPjTfxpI22": {
+    "total_messages": 58,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 58,
+    "average_messages_per_project": 58.0
+  },
+  "3EMGMrSKg8R2uLRDnfKUXQy7Jbb2": {
+    "total_messages": 96,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 96,
+    "average_messages_per_project": 96.0
+  },
+  "3GSSMxGtWTU4D7oaJO0HZq0CsfE3": {
+    "total_messages": 188,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 184,
+    "average_messages_per_project": 94.0
+  },
+  "3Q7yfPTmBwY24XotEUDSQbDPhcn2": {
+    "total_messages": 54,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 54,
+    "average_messages_per_project": 54.0
+  },
+  "3QCbCOsoMnNPtt0hKUuIYiksDa73": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "3uatHxLMvnZvtiX9pebuC24qS142": {
+    "total_messages": 78,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 76,
+    "average_messages_per_project": 39.0
+  },
+  "4IY9bIcreOhyyIwWbDEOAeQNecD3": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "4hdDTQiiTASei1fNwulytggVROj1": {
+    "total_messages": 42,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 14.0
+  },
+  "4sz8z0MLBRXBnR4IAK5hzpUXlTO2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "52K3X3VM4CQdiRhje4fX2cHhDJe2": {
+    "total_messages": 72,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 52,
+    "average_messages_per_project": 24.0
+  },
+  "554oVCtQiqVNxlKhUciHUFQUuGO2": {
+    "total_messages": 62,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 62,
+    "average_messages_per_project": 62.0
+  },
+  "5CykE5wpd5TMRW42DQ7rPu6eNtq2": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "5VVQdxbL5LVikgyBXiO7S9j4sWo2": {
+    "total_messages": 98,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 98,
+    "average_messages_per_project": 98.0
+  },
+  "5ioACAtefcXL3ukRhowInedMuM03": {
+    "total_messages": 60,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 58,
+    "average_messages_per_project": 30.0
+  },
+  "5kQwnOj5kcY45ACRUMBfZ7R4DnJ3": {
+    "total_messages": 72,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 72,
+    "average_messages_per_project": 72.0
+  },
+  "66CZNPzN9FZlovVppKKNDdNfsZt1": {
+    "total_messages": 52,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 26.0
+  },
+  "6J5IFGBeahcEKvhMYbLxrEa4TXR2": {
+    "total_messages": 42,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 42.0
+  },
+  "6bAPBn4IN0hwm4jucVHKSON3Zs03": {
+    "total_messages": 44,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 22.0
+  },
+  "6fAY2ENbsjTnFAKmDvnu1vmcEpi1": {
+    "total_messages": 42,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 42.0
+  },
+  "6iNLESAmJfYtrdvABgn3eM3FC0j1": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "6ywAPTiS35dSSb1ROcmAOun5lu43": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "70habUussRgxAtpXZbNOjZLxH5l2": {
+    "total_messages": 104,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 104,
+    "average_messages_per_project": 104.0
+  },
+  "7Ap2BczsTnTBqpdq8NlU6bmuXEL2": {
+    "total_messages": 36,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 18.0
+  },
+  "7HMlBV7XSedmAau2vppQ20EFQmz1": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "7QIh3ccHUpOTfumm2cB9PSlVQLd2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "7a4XrFKR8bZdmHQvJdnUSx6vkJs2": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "7hqyindjOTREVQWawPGYTCWLU2l1": {
+    "total_messages": 44,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 22.0
+  },
+  "84PrloTZHjZYRFYpKrr5zYzCw6U2": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "84XLPmIwxIV9w2PsotbABOoYMSZ2": {
+    "total_messages": 82,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 82,
+    "average_messages_per_project": 82.0
+  },
+  "8Bz015wBwNM4jQBCvWGOckbFCvY2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "8GEboEuVQGVg0cp9HP26ALn0vJJ3": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "8Zdzjp7fSESsXWTRBVcZHzaBNoq2": {
+    "total_messages": 62,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 62,
+    "average_messages_per_project": 62.0
+  },
+  "8ZlzjBX86CQ4rvCmcY8vrTHBL4q1": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "8rgkFyFUa6V5kW3VkWG8W3kJYJA2": {
+    "total_messages": 42,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 42.0
+  },
+  "8vIGha9DRtVyxo55Pd8Z60Tm7Df1": {
+    "total_messages": 110,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 86,
+    "average_messages_per_project": 55.0
+  },
+  "8wvP6mh2d9PnDBes9Prwqe7zv4r1": {
+    "total_messages": 86,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 60,
+    "average_messages_per_project": 28.67
+  },
+  "8yJeqbPs3GU4LP8XFlNSaI4NQBH3": {
+    "total_messages": 51,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 25.5
+  },
+  "90dfOK9kFUQPEScydIfwaZKNMwm1": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "92q1zQE4bJWs1Tdbb59tdhgwPGN2": {
+    "total_messages": 200,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 198,
+    "average_messages_per_project": 100.0
+  },
+  "97gLPt8KL5TWAo24y9swCU49B7u1": {
+    "total_messages": 58,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 58,
+    "average_messages_per_project": 58.0
+  },
+  "9eicESFGWOSxEgW9YFqQ10wVnaE2": {
+    "total_messages": 82,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 82,
+    "average_messages_per_project": 82.0
+  },
+  "9mFOpkGpqaar595wXBfvb1LbVDI2": {
+    "total_messages": 40,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 13.33
+  },
+  "9mYvP8lHWbTDDlAITYyR3lJypqw2": {
+    "total_messages": 116,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 116,
+    "average_messages_per_project": 116.0
+  },
+  "9tdCuLq3m1SwyTya703547U0EGB3": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "A1WhD3LaswhErm3Y6fxZ8dIRsCI2": {
+    "total_messages": 72,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 72,
+    "average_messages_per_project": 72.0
+  },
+  "A1Y9q863S0XbOZBZq5B9MYBGK2l2": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "AJC6iOA6SeQI4IwgmUQpjUHN4Wj1": {
+    "total_messages": 250,
+    "total_projects": 10,
+    "max_messages_in_single_chat": 104,
+    "average_messages_per_project": 25.0
+  },
+  "AN1qLRAzKvSOQUYE0EEQ9OwPcqf2": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "AgCht8mcMQWn8Z7LpgKF5IKTcO92": {
+    "total_messages": 128,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 122,
+    "average_messages_per_project": 64.0
+  },
+  "Arv4aTv7B7gUfPD8JdJHTMenx073": {
+    "total_messages": 86,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 86,
+    "average_messages_per_project": 86.0
+  },
+  "Axez08pfQlRN9KCadiRx4G9VZ0L2": {
+    "total_messages": 54,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 54,
+    "average_messages_per_project": 54.0
+  },
+  "B66UaQ85vSOArYFAAjM1QPddGFJ2": {
+    "total_messages": 116,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 116,
+    "average_messages_per_project": 116.0
+  },
+  "B7gbi6FCpASFiLv9zX4RRUJOvYW2": {
+    "total_messages": 44,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 22.0
+  },
+  "BD8Fywjh3kNHg8XPDqbxi6aMVhz2": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "BclsFYupMiNOW2peSg96sQZ25RW2": {
+    "total_messages": 172,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 172,
+    "average_messages_per_project": 172.0
+  },
+  "BejjeYcpy9hEzDFuJIkGhImmIUw1": {
+    "total_messages": 62,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 62,
+    "average_messages_per_project": 62.0
+  },
+  "BiQLlKfPfWM7e1Q7WXPzEJz5lUG3": {
+    "total_messages": 90,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 90,
+    "average_messages_per_project": 90.0
+  },
+  "Bt29m64iqlYo5tiurMGyzHhf6Yr2": {
+    "total_messages": 76,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 76,
+    "average_messages_per_project": 76.0
+  },
+  "Bt9M61axcXdmwTGxWj0bEfrmCZ92": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "C5aHGWYcyaTs59NUxypaU4IviVa2": {
+    "total_messages": 66,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 66,
+    "average_messages_per_project": 66.0
+  },
+  "CHtuyY0qTAgJohQwdZrdNcZLtEZ2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "CJYmMT1i91aksOcSFvzzUVnvZGq1": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "COvuJMbJtdaRGzqJ1XMoITyv8yg1": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "CWLTzfJOazbHcZ1ydcFKTyyz0KS2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "Crq7UQkgtUdiKnzwxicsflbAnxu2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "CyspjgpmyNVZFfuTTEKC3M1obTh1": {
+    "total_messages": 120,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 120,
+    "average_messages_per_project": 120.0
+  },
+  "D15UBvPVhINuT7BEwR77QOfYX9H2": {
+    "total_messages": 52,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 52,
+    "average_messages_per_project": 52.0
+  },
+  "D31OiVtYvRhpcwmKHoqPBwQfPhU2": {
+    "total_messages": 128,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 128,
+    "average_messages_per_project": 128.0
+  },
+  "DCr1eVvJfBP8SA7G5vQqwkAvTex1": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "DEaQE7lFD8Qacj1G6sLZ4aLIIWt2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "DWpmRCo1XdM2yqPKZeKGODBoPJx1": {
+    "total_messages": 120,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 120,
+    "average_messages_per_project": 120.0
+  },
+  "DZeBQmwtOTSawMRo2G0B1BlPESp1": {
+    "total_messages": 50,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 25.0
+  },
+  "Dd7WUHKvCXWRlRQYLAE5gyRBHl52": {
+    "total_messages": 147,
+    "total_projects": 13,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 11.31
+  },
+  "DzzXadE2KWbZqLFKUNYGnP7Hqg22": {
+    "total_messages": 68,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 22.67
+  },
+  "ED4oyWzVPdeqCGK0yNoh4ciouZC3": {
+    "total_messages": 86,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 82,
+    "average_messages_per_project": 43.0
+  },
+  "EE3HRyAARYbXsfjGH0tC0I29WmH3": {
+    "total_messages": 44,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 44,
+    "average_messages_per_project": 44.0
+  },
+  "EOeNATTxG1TZIXKqSo96PIdCIPg2": {
+    "total_messages": 180,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 154,
+    "average_messages_per_project": 90.0
+  },
+  "Easmdxc52sSdfld7iBiWcIZRjbe2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "Efgma5GLwSdYrnM8GL06YmW9jNA2": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "EiR229zuLJeF9PpsQIFru629L8e2": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "EinraIwtvUNZaeb7SZfQVW755JC2": {
+    "total_messages": 44,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 44,
+    "average_messages_per_project": 44.0
+  },
+  "EoMlCw3JMsbvw3oxPJrVzQjsJVM2": {
+    "total_messages": 50,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 50,
+    "average_messages_per_project": 50.0
+  },
+  "F4tuIjJZknZSHclb1JtNZITjJBk1": {
+    "total_messages": 82,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 82,
+    "average_messages_per_project": 82.0
+  },
+  "F5CKZYhihHPzgxBGx2X5jn2hyix2": {
+    "total_messages": 48,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 48.0
+  },
+  "F7GkRpngeiMU4TpjLc9zn2w7NyA3": {
+    "total_messages": 48,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 48.0
+  },
+  "F9r8UUG9qyaBYeQwCxUW482M2fo1": {
+    "total_messages": 88,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 88,
+    "average_messages_per_project": 88.0
+  },
+  "GLXNefD4Y9Uap6nFwGVPkXTcMVK2": {
+    "total_messages": 68,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 60,
+    "average_messages_per_project": 34.0
+  },
+  "GLyS6NGpSjM8Djia0L3CovuK6o13": {
+    "total_messages": 126,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 126,
+    "average_messages_per_project": 126.0
+  },
+  "GM0VG8HsrJX5BwuNCa8sp4ctR5T2": {
+    "total_messages": 66,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 33.0
+  },
+  "GOJS5I0sJzYdGKSUls7hZ3GR7Dp2": {
+    "total_messages": 65,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 32.5
+  },
+  "GTplDXOjHKgAL2mEgaMyNBwd65u2": {
+    "total_messages": 102,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 64,
+    "average_messages_per_project": 34.0
+  },
+  "Getl3s9r2YMwIHJCDMEz83bBkK93": {
+    "total_messages": 68,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 34.0
+  },
+  "GjSQqX4TTcQPYISZq0ypD5bcXws1": {
+    "total_messages": 109,
+    "total_projects": 4,
+    "max_messages_in_single_chat": 62,
+    "average_messages_per_project": 27.25
+  },
+  "GxQVzEYQGZW05U0FXzj5dEcZ5Rp1": {
+    "total_messages": 50,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 16.67
+  },
+  "GymTr1VMGHOBA5hiB0dzbVBWK292": {
+    "total_messages": 58,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 58,
+    "average_messages_per_project": 58.0
+  },
+  "HAAcfyD5mvfluZA3dneT5MetJDE2": {
+    "total_messages": 60,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 60,
+    "average_messages_per_project": 60.0
+  },
+  "HMXurFkWDEMxOta4CIhYmaoewcl1": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "HRkWpI6agfaBX4sNe9dsdicxMAw2": {
+    "total_messages": 150,
+    "total_projects": 4,
+    "max_messages_in_single_chat": 66,
+    "average_messages_per_project": 37.5
+  },
+  "HUtpyQBqAodEZnROjcRWOZRiTK03": {
+    "total_messages": 158,
+    "total_projects": 4,
+    "max_messages_in_single_chat": 84,
+    "average_messages_per_project": 39.5
+  },
+  "HVTCN73kv0WQa9EnmdtWLTOGsE93": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "HX4yI4WrEsP8qnyO5EqlQ4jqc7D2": {
+    "total_messages": 48,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 48.0
+  },
+  "Hdt9ruC2LvYDm7KsoPuMhx11zZE2": {
+    "total_messages": 50,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 50,
+    "average_messages_per_project": 50.0
+  },
+  "Hit1BfCAYXXkmvVeB07vpA2mLlB3": {
+    "total_messages": 94,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 31.33
+  },
+  "Hsfl5cfcqShg96q9Tx4kTmK71sd2": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "HuAxRpmMHRfsqctzjb19LnuAAfF3": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "I0CfSbvc1wYOoZsW3IySzuh4Lkg1": {
+    "total_messages": 150,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 150,
+    "average_messages_per_project": 150.0
+  },
+  "I8Bj1qRy6Zh02rk4WtBPMJL5vRn1": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "IAgYvrYXNUWT2ZmigiY5cEnje1y2": {
+    "total_messages": 122,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 122,
+    "average_messages_per_project": 122.0
+  },
+  "IBHOBCdkexZsB7d1Ga0XuLDUDkH2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "IBWAheeDlfhdIx7MIm23Xlz1CEj2": {
+    "total_messages": 134,
+    "total_projects": 4,
+    "max_messages_in_single_chat": 52,
+    "average_messages_per_project": 33.5
+  },
+  "ICKSpz6Bn1XxwtwOKaBxlG9JpQV2": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "IDWkpa4FuIaZ4AdjpUczxWlUItn1": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "IE3WCiUOUmd89xO175jTx5oel0B2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "IRYDXgHlzFMDtK8qWh3BowZDvsa2": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "IYNs7iFVeVUJe19GxNWEW0giVRu2": {
+    "total_messages": 54,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 18.0
+  },
+  "InDRn7HQ9AhTCPKwkacFWX5F4DS2": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "J5kwN1f7C2UClzIp6yqF22K9JZc2": {
+    "total_messages": 42,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 21.0
+  },
+  "JCymaMjWw0d2FgQocW0JAwdh8es1": {
+    "total_messages": 270,
+    "total_projects": 4,
+    "max_messages_in_single_chat": 224,
+    "average_messages_per_project": 67.5
+  },
+  "JOxyBGSRxQV9XnQVyQ8M2KS5GN13": {
+    "total_messages": 104,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 104,
+    "average_messages_per_project": 104.0
+  },
+  "JVuPvt27mIPHFRoP8Q76PcTfjsq1": {
+    "total_messages": 48,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 24.0
+  },
+  "JX5iQiPLkFN1m8cHmAh0wz9xUr63": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "JXjesS8GwhfdJDwsUVkf9UAMyAN2": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "Ja4CM9nzAtViQtiSXT9PO1W1Vhh1": {
+    "total_messages": 42,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 21.0
+  },
+  "JsbFgJEMJwWsEIByMmwQXrPqooi2": {
+    "total_messages": 86,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 86,
+    "average_messages_per_project": 86.0
+  },
+  "JsjrtRdJdtcIFRK6K6Zb0VQuzRH3": {
+    "total_messages": 80,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 80,
+    "average_messages_per_project": 80.0
+  },
+  "Jw2vTGMbZ4fu6jRN5aYaq5fQ9fE3": {
+    "total_messages": 68,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 54,
+    "average_messages_per_project": 34.0
+  },
+  "K09yjXC3YlXNjDU5jxVA7VZ2jgq2": {
+    "total_messages": 84,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 84,
+    "average_messages_per_project": 84.0
+  },
+  "KJXnfaW2mFddgcrLv5awe8Ixho43": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "KRGKCClhsWO8Zd0OBYzGAjjELPU2": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "LA8vGqFEgcP4ZzYB9TjSk2eA8S32": {
+    "total_messages": 56,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 56,
+    "average_messages_per_project": 56.0
+  },
+  "LBuX2f194GM8RuRhgzM2Tjn0mKI3": {
+    "total_messages": 68,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 68,
+    "average_messages_per_project": 68.0
+  },
+  "LL4iXqwpDUYpYUuPsg6LycPks712": {
+    "total_messages": 59,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 29.5
+  },
+  "LNgnz3HXmbdHlOI34SFwjgM7UPM2": {
+    "total_messages": 42,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 42.0
+  },
+  "LXlfPM2WEvX3HsRwVP5h905eGtA2": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "LcyEHdcDl0SoIDQ3gcWJXBbek6X2": {
+    "total_messages": 66,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 66,
+    "average_messages_per_project": 66.0
+  },
+  "LhFxlfypLyW7M9fE3gXWyTuccsp2": {
+    "total_messages": 50,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 50,
+    "average_messages_per_project": 50.0
+  },
+  "LtzFLKl41pUgTa88mG0hx2Bakmn1": {
+    "total_messages": 56,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 56,
+    "average_messages_per_project": 56.0
+  },
+  "LvQ7LniZBVMEvBQEwGAhMNQGf8t1": {
+    "total_messages": 64,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 60,
+    "average_messages_per_project": 21.33
+  },
+  "M1Z3JqTJ8tOMU0VivmKy6fM71Fk2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "M7FDqiU6aDV97fDTQy2LkPpwdv82": {
+    "total_messages": 50,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 50,
+    "average_messages_per_project": 50.0
+  },
+  "MC4LBgevRYTUzg6UMDTT6P4QEXj1": {
+    "total_messages": 44,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 44,
+    "average_messages_per_project": 44.0
+  },
+  "MI12YYFzkAcXSOdbTRewnhCuhxf1": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "MPEUiP1zKabo3N6Mzdw3toEpQrM2": {
+    "total_messages": 68,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 34.0
+  },
+  "MPJ5HTFVRQh1IWoaxk2ytcsrhih2": {
+    "total_messages": 52,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 50,
+    "average_messages_per_project": 26.0
+  },
+  "MXG7j159JKh90AORjvGFTwjCDHu1": {
+    "total_messages": 248,
+    "total_projects": 4,
+    "max_messages_in_single_chat": 236,
+    "average_messages_per_project": 62.0
+  },
+  "MqYatc952nYWieh75K52LPHie882": {
+    "total_messages": 37,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 37,
+    "average_messages_per_project": 37.0
+  },
+  "MtLGmL01jENq0BppfcoEY0pm6M93": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "MwlxR0Q84pQF3JXuFeMNK6BrtXt2": {
+    "total_messages": 72,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 72,
+    "average_messages_per_project": 72.0
+  },
+  "MwyFqb5PTWUFGoGnymptUi4NE393": {
+    "total_messages": 44,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 22.0
+  },
+  "N6sB8dxGmzRncCBPJsCuPoTwOjG2": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "NR9Go5DeDCa4MBLmC4NMO5XI6mw1": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "NYKsGwa0p5cU5dwwwVQ0nO85GE53": {
+    "total_messages": 106,
+    "total_projects": 4,
+    "max_messages_in_single_chat": 58,
+    "average_messages_per_project": 26.5
+  },
+  "NsidUvuaWHOZZEMAccJRw5h2U103": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "Ny4pEupUaSXffbzGISbSLmia0mu1": {
+    "total_messages": 44,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 44,
+    "average_messages_per_project": 44.0
+  },
+  "O159gW4hAGMKhJ4KwhUoKo9u0y92": {
+    "total_messages": 138,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 136,
+    "average_messages_per_project": 69.0
+  },
+  "OVGeqPBBPGZRKf0ceuHknm79UTr2": {
+    "total_messages": 50,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 50,
+    "average_messages_per_project": 50.0
+  },
+  "OXytJHqjANdozKBM3rix0PUT4JV2": {
+    "total_messages": 230,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 136,
+    "average_messages_per_project": 115.0
+  },
+  "Oex5EdygZQgpwdws00Q9MApPRak1": {
+    "total_messages": 120,
+    "total_projects": 5,
+    "max_messages_in_single_chat": 90,
+    "average_messages_per_project": 24.0
+  },
+  "Ol2VJhvKUrgGhoQ0VStHT0AG41B3": {
+    "total_messages": 60,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 30.0
+  },
+  "Op5jFv2LmoaeJQKcHqsVFfpaXNU2": {
+    "total_messages": 422,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 276,
+    "average_messages_per_project": 140.67
+  },
+  "OrjlEixNsKU935DlyhBvIttiyUm1": {
+    "total_messages": 182,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 90,
+    "average_messages_per_project": 60.67
+  },
+  "Oxt5Lu3fgRdeXMMwUBS8BsZ9Xgq2": {
+    "total_messages": 90,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 90,
+    "average_messages_per_project": 90.0
+  },
+  "P30XTd9l0mP2oNsnVoXUPaMlKRr2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "PFJPOugnFhcGoXh6YGJwn4pJbTV2": {
+    "total_messages": 74,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 74,
+    "average_messages_per_project": 74.0
+  },
+  "PU7rPhj8cuXER8clZgSXiJz6lJ83": {
+    "total_messages": 242,
+    "total_projects": 8,
+    "max_messages_in_single_chat": 66,
+    "average_messages_per_project": 30.25
+  },
+  "PhyrDb9k0HVpFLERNJTPCfWXwqj2": {
+    "total_messages": 60,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 60,
+    "average_messages_per_project": 60.0
+  },
+  "Pjbb3z5CYOXUuMmywlxVB689lnw2": {
+    "total_messages": 46,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 44,
+    "average_messages_per_project": 23.0
+  },
+  "PndpsYhA2shHwvdVKbAt8ZXN9ff2": {
+    "total_messages": 48,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 24.0
+  },
+  "Q8BxoV0VyLP0QOMw3Mlp6P3a4Ro1": {
+    "total_messages": 48,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 24.0
+  },
+  "QP4S5ZTVlTXqTDlwie7d0p2UW0q1": {
+    "total_messages": 50,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 25.0
+  },
+  "QWv5ajb3UlR986Nw3O3875l730t1": {
+    "total_messages": 98,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 98,
+    "average_messages_per_project": 98.0
+  },
+  "QahSoemyY7gtRkWUvvmSdCfglSk1": {
+    "total_messages": 172,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 172,
+    "average_messages_per_project": 172.0
+  },
+  "QhI6ufnFGTTWx0nTx7PZGuBvk252": {
+    "total_messages": 38,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 19.0
+  },
+  "QmfQWjVWHpcSHPjJJzSM4Poba7x1": {
+    "total_messages": 178,
+    "total_projects": 7,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 25.43
+  },
+  "QnujU7kgtGNYEq09lEyh7qEDT1E3": {
+    "total_messages": 73,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 73,
+    "average_messages_per_project": 73.0
+  },
+  "QoLpCFASygftHINy5jpsELswiNp1": {
+    "total_messages": 42,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 42.0
+  },
+  "Qu8FSFZszeg3V6TJzEPiES2fFIH3": {
+    "total_messages": 55,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 55,
+    "average_messages_per_project": 55.0
+  },
+  "R0tqTiCSaZhOWN3YrKekSzpDrly1": {
+    "total_messages": 62,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 31.0
+  },
+  "RFBqrGeLDoeoyXEohJtxNX0Dguq1": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "RS0DlRAalXUbFsZO5NlmhjoIuqK2": {
+    "total_messages": 42,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 42.0
+  },
+  "RSLEcLdZXtYw70zsa6DX7Jd7FK13": {
+    "total_messages": 42,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 42.0
+  },
+  "RSgJoRzZLIdqLDWSDBYdL2KTCJV2": {
+    "total_messages": 42,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 42.0
+  },
+  "RzQ5AMRLTUPPV4wV6aDWUXKb1zC3": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "S6k3bPUQFidiuT3VBB1feVQRiMO2": {
+    "total_messages": 120,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 120,
+    "average_messages_per_project": 120.0
+  },
+  "SMUeY3rTUhc1FGmI4r7Thf1fTjQ2": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "SNI5SntCbIaVx2FN061FpwnsCjd2": {
+    "total_messages": 130,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 114,
+    "average_messages_per_project": 65.0
+  },
+  "SYN67dhyDPW0vJofJZmqYACcYQ12": {
+    "total_messages": 70,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 70,
+    "average_messages_per_project": 70.0
+  },
+  "SxvSueZHSgS8j7owjYJRPZlpMnS2": {
+    "total_messages": 62,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 62,
+    "average_messages_per_project": 62.0
+  },
+  "T96ktxPfPdbp4wPZRYTku8F1k2F2": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "TAitKTrd6LXGo9hGFOxD7Wshb342": {
+    "total_messages": 64,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 64,
+    "average_messages_per_project": 64.0
+  },
+  "TBERG47r94RzrW1r3C3YI5ayltD3": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "TKkerEYdfcXFVSqns1Btrg1Gbku2": {
+    "total_messages": 48,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 48.0
+  },
+  "TRvNAdfyVGW2gCe1U6N2PL5Fke32": {
+    "total_messages": 42,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 21.0
+  },
+  "TcZtvzGxqKN38CCEUoPwktQmmhr2": {
+    "total_messages": 88,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 88,
+    "average_messages_per_project": 88.0
+  },
+  "TnDKJaEJLufxiY63xx2uUNn7hmm2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "TrMfvfTPcUO4yGJ4944GuxEVC0I3": {
+    "total_messages": 42,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 42.0
+  },
+  "TyRTiXSlIQWwrCJEEIAQnVdgOrA3": {
+    "total_messages": 100,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 100,
+    "average_messages_per_project": 100.0
+  },
+  "U9oRtr2ulTakj2PAwoyuB0izHGt2": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "UG3lYvQIL8R28xQjhbuHxHVi4pd2": {
+    "total_messages": 80,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 66,
+    "average_messages_per_project": 40.0
+  },
+  "UNFiqP0rOlcWAEVOLEEfKn3zFU72": {
+    "total_messages": 145,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 131,
+    "average_messages_per_project": 48.33
+  },
+  "UldS4ERcQlcEUnYdl6pGY3OJMtQ2": {
+    "total_messages": 51,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 37,
+    "average_messages_per_project": 25.5
+  },
+  "UpYGROXmZJTD4vNYezeZdN3uKUy1": {
+    "total_messages": 204,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 204,
+    "average_messages_per_project": 204.0
+  },
+  "V1wQ626kKLUTRjrA8W7Ws69PqdH2": {
+    "total_messages": 48,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 48.0
+  },
+  "VFaVLRinYtO8CTXAOVrKgmfkdEw1": {
+    "total_messages": 36,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 18.0
+  },
+  "Vdm1ppYrfzbT7L91mhACop70m3c2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "VtEOc5wmOAWJkNp8W1TRnNhYqJ73": {
+    "total_messages": 46,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 23.0
+  },
+  "VvfleLtGjLQpRqrxfxpmn6pxtCB2": {
+    "total_messages": 44,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 44,
+    "average_messages_per_project": 44.0
+  },
+  "VxlUx4movmYj5vd23GF6RussPDx1": {
+    "total_messages": 54,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 54,
+    "average_messages_per_project": 54.0
+  },
+  "W6jSwwErL7gvxT53uqLM2vypDDJ2": {
+    "total_messages": 68,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 56,
+    "average_messages_per_project": 34.0
+  },
+  "W7sRM4aRPEPLpg2Nqhs2KkLGNMI3": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "WMLMRUhTzhXPG5fOSJTgt3Wolv73": {
+    "total_messages": 114,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 114,
+    "average_messages_per_project": 114.0
+  },
+  "WkQZQZwTEHQpYxYNjfpyt5buzNH2": {
+    "total_messages": 94,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 94,
+    "average_messages_per_project": 94.0
+  },
+  "WlqBFR00ekfqspAFNXQMTl8Dd4q1": {
+    "total_messages": 50,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 50,
+    "average_messages_per_project": 50.0
+  },
+  "X0wkwLbPEwTe81zUrw1JnYpZKqr2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "X5yUiJCcz4Z989sr3xkKocrn8c42": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "XmgeSEAxQwgVqxDab5rc5Edv5AC3": {
+    "total_messages": 114,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 114,
+    "average_messages_per_project": 114.0
+  },
+  "XpPfJGrgFePFDE4uNfCltgXvtim1": {
+    "total_messages": 57,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 19.0
+  },
+  "XqqW7SkCepPPFTUNpVbPXzN7cNx2": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "YDvKs5Z8qBdVKAoIVJCg8U5wFqx2": {
+    "total_messages": 58,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 58,
+    "average_messages_per_project": 58.0
+  },
+  "YJAM3OaqXfXAnYn66mvuaRAlR4q1": {
+    "total_messages": 142,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 142,
+    "average_messages_per_project": 142.0
+  },
+  "YXeyLjwgvEWSJN6olhwDVxXqqmv1": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "YietneaY0JNm00OP89tcFWakVQp2": {
+    "total_messages": 37,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 33,
+    "average_messages_per_project": 18.5
+  },
+  "YkSfCpTC82ZMW07ZRPSpT9dkE2q1": {
+    "total_messages": 69,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 34.5
+  },
+  "YkY6ZNV8fbbc1hByfUYQnxoeo6v2": {
+    "total_messages": 40,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 20.0
+  },
+  "Yrijd21SulgI77AJlLtnkwxDXwr1": {
+    "total_messages": 118,
+    "total_projects": 5,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 23.6
+  },
+  "Z2YYLzBwg5derzESsO9oDQWwHSs2": {
+    "total_messages": 132,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 106,
+    "average_messages_per_project": 66.0
+  },
+  "ZfJYBGgy88QRSwXzRMNaUuazgIZ2": {
+    "total_messages": 66,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 33.0
+  },
+  "Zt9WYkdzePc6Xnnv6WUeeQqVj262": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "a21XKrggdzXR7gbfrj1txpggPyd2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "aBbRHk044mORHL78FP2caZSGAQ33": {
+    "total_messages": 62,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 54,
+    "average_messages_per_project": 31.0
+  },
+  "aOywBY9ryLRoFKPnt1Op49vCx3r1": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "aSkmOcDNdgNRNYPsMQYrtqAk7Et2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "adAIye7cdwbF2SJ1bBjtk4keftD2": {
+    "total_messages": 44,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 44,
+    "average_messages_per_project": 44.0
+  },
+  "ai0NIYODrLaDgt3dwdflrQx11en2": {
+    "total_messages": 54,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 54,
+    "average_messages_per_project": 54.0
+  },
+  "au2H1ozqNlgFDbI96GlHMFzB8qC2": {
+    "total_messages": 80,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 80,
+    "average_messages_per_project": 80.0
+  },
+  "aweuYrcLaJa0z2KoZyrE2oCuqJ73": {
+    "total_messages": 66,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 33.0
+  },
+  "ayFhUZUDTJR4nCnXgdEyhdbJdKj1": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "b9h6vKk0xrXI7rkpieGcZgw1Jnw2": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "bGtgmA2AxwZCgGqTTq1cjCZaxdF3": {
+    "total_messages": 56,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 56,
+    "average_messages_per_project": 56.0
+  },
+  "cH0JjVX8Y5Rbo6T06ADfpIK7Ra62": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "caZBRLAvWUNZxXVssBPE3ikH0LS2": {
+    "total_messages": 46,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 23.0
+  },
+  "ckBWfINDH1Mn21QgqH0OrrDRQvi1": {
+    "total_messages": 106,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 106,
+    "average_messages_per_project": 106.0
+  },
+  "cmlQ4cGuPESm7AosfaP7JfbceUd2": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "cqVGcw8OjXdvabU8YC1KpaPPRl93": {
+    "total_messages": 160,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 60,
+    "average_messages_per_project": 53.33
+  },
+  "cqsAuzCVk1Q0LScVpoTNsJJ4jF43": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "cv0zFuDhxHVNJvPzLzlP8ugvnI12": {
+    "total_messages": 204,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 204,
+    "average_messages_per_project": 204.0
+  },
+  "d1Qt35jxT5U93pkijjhKIERL3jy2": {
+    "total_messages": 54,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 54,
+    "average_messages_per_project": 54.0
+  },
+  "d3ki6dcqfGeNPXe7VRQVKKZNJuv1": {
+    "total_messages": 44,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 44,
+    "average_messages_per_project": 44.0
+  },
+  "d4rHOpzThNbVlFPvkfEffDi2XN83": {
+    "total_messages": 112,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 98,
+    "average_messages_per_project": 56.0
+  },
+  "d8AIV6qWTCRGCL2glUEPtDAQQu43": {
+    "total_messages": 42,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 42.0
+  },
+  "d9paHHchqVTGak8qm364s9zcCly1": {
+    "total_messages": 106,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 100,
+    "average_messages_per_project": 53.0
+  },
+  "dDcWvWBlMgaKeFxFfNAXdyd03AJ3": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "dIzDSnlSQSX0N0LFLLxnJZr3K1w1": {
+    "total_messages": 60,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 56,
+    "average_messages_per_project": 20.0
+  },
+  "dOvz1V6saSanWQrs2HwXHoqlwgI2": {
+    "total_messages": 51,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 25.5
+  },
+  "dXWsEJDtSCNqLfPa4KHM6I3iODy1": {
+    "total_messages": 92,
+    "total_projects": 4,
+    "max_messages_in_single_chat": 56,
+    "average_messages_per_project": 23.0
+  },
+  "ddFYd49STEelkvNtMOSoYCHgSLm2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "dvg4kpKZr1eKLQlucP4zG155aIS2": {
+    "total_messages": 152,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 148,
+    "average_messages_per_project": 76.0
+  },
+  "e1PeXSrWAVbRgr69n24nNGYmZz23": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "e42tYzfIL8Pc3jzKySoRlS5iuuK2": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "e66492SGzYVaAYLC8nnNedsD5HZ2": {
+    "total_messages": 96,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 96,
+    "average_messages_per_project": 96.0
+  },
+  "eBBmyZ0lQBMJIQfznmLq1rcBh9H3": {
+    "total_messages": 122,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 122,
+    "average_messages_per_project": 122.0
+  },
+  "eDhY1lHuEuclWixAa4iqbLc16Be2": {
+    "total_messages": 80,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 80,
+    "average_messages_per_project": 80.0
+  },
+  "eMi4ZQ67vQMf3ACFHes69psSMhc2": {
+    "total_messages": 42,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 21.0
+  },
+  "eiQ18zXVjVgpksMyEnStWYbnHUM2": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "eoitzQKEBRM9LZPXY6oHasn51vo2": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "fDbWUclcPMcPifvQPebX6CMIwy43": {
+    "total_messages": 59,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 19.67
+  },
+  "fG0QUlmi6tN6ZDO8344LtDO7DXt2": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "fOXukhwT1whMw0Ub0A9g8wbqg7K2": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "fjtyEigJk8ag0yb5xmsjnlOzIv32": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "gRmGofXFshgKwoM89PcTnVOBoOO2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "gklfiZnsFbMLRfPJxn88SL8eh3w2": {
+    "total_messages": 42,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 21.0
+  },
+  "grooroNoMiSJ9mF24CA71ZzrTHo2": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "h0b1srgRmpUb6fQnz5yPLKB3BE43": {
+    "total_messages": 94,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 47.0
+  },
+  "h6GlmC5P9ETgs5nDOdQmIYM6gVQ2": {
+    "total_messages": 100,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 86,
+    "average_messages_per_project": 50.0
+  },
+  "hMPz0ZiPIhTak8XqAD3s02Pqppo2": {
+    "total_messages": 60,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 20.0
+  },
+  "hMV0OcUwdAdVcoJH6xqbFChf72z2": {
+    "total_messages": 40,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 20.0
+  },
+  "hYV2R2YhUeflgsLkhD7mXzKUfB93": {
+    "total_messages": 82,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 60,
+    "average_messages_per_project": 41.0
+  },
+  "hiSv1S6GaIU4flSXCSuEwBy2Kw53": {
+    "total_messages": 72,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 72,
+    "average_messages_per_project": 72.0
+  },
+  "hrIHXunYUPNish8ZaGN8RQfYD5f1": {
+    "total_messages": 66,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 66,
+    "average_messages_per_project": 66.0
+  },
+  "ht59undlInYRNNJoCHjuDr2KWrm1": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "iJZebVGwNYgQ03JvPAgzXtfJUw03": {
+    "total_messages": 66,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 54,
+    "average_messages_per_project": 33.0
+  },
+  "ii1pMIDZCtQDcvE2RvGnZ4JKlVp2": {
+    "total_messages": 54,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 54,
+    "average_messages_per_project": 54.0
+  },
+  "ipBajmOx27UJ4cJw65e4DCyvJNk2": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "iqg5TpjU2YUM0BVUfIeE0YsXNnr1": {
+    "total_messages": 70,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 70,
+    "average_messages_per_project": 70.0
+  },
+  "j6QAsDUYLeXW2rSsEn2bHsV634j1": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "jkAt7uAa8FYYWdyhr8kiQeQaMio2": {
+    "total_messages": 46,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 23.0
+  },
+  "k4TMLES2xQVvwOnLgvBDwUYsEfk1": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "k5vwZCJGEgQrrUNIyYhnebKTyYf1": {
+    "total_messages": 92,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 92,
+    "average_messages_per_project": 92.0
+  },
+  "k8lUYo9Ew3cfr2F2bsr6U44YDYq2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "kT8huJFVAfhy3eKfqiDsE5feyJY2": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "kZ2VnTGDiwPakG5fNWLneypQq533": {
+    "total_messages": 66,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 58,
+    "average_messages_per_project": 33.0
+  },
+  "kfQzbozqzTP6hZc3dTajIsMLUIw1": {
+    "total_messages": 62,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 54,
+    "average_messages_per_project": 31.0
+  },
+  "khaRk7q3ajWwCOpznmJ63YLXCXA2": {
+    "total_messages": 196,
+    "total_projects": 4,
+    "max_messages_in_single_chat": 118,
+    "average_messages_per_project": 49.0
+  },
+  "kmeOg6XR5KWtdRj149Ysw7eGidA3": {
+    "total_messages": 50,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 44,
+    "average_messages_per_project": 25.0
+  },
+  "knzRwg0ucIMPic84EiOHlQpAphJ3": {
+    "total_messages": 102,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 82,
+    "average_messages_per_project": 34.0
+  },
+  "konRx4wyFedpsOGCiuq95oN2sgC2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "l6Xf4L7raFNZezRlfZEXv0w0Shx2": {
+    "total_messages": 51,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 51,
+    "average_messages_per_project": 51.0
+  },
+  "lK5pNPQ1sFZjVcdjmbK7Du2Ot3b2": {
+    "total_messages": 58,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 58,
+    "average_messages_per_project": 58.0
+  },
+  "lQfg5qPdkNVTpt5MM3Cd35cPJqM2": {
+    "total_messages": 48,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 48.0
+  },
+  "lp3dCyFfkKWafVJ9rf1K9Qnnnhf2": {
+    "total_messages": 78,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 78,
+    "average_messages_per_project": 78.0
+  },
+  "m4ShXXa633O58P4mX9AkH1cd1ve2": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "mRNKRrMThbbIhdNxbrYH5JqL49F2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "maFsscF7refBLIkwHGmxViYCqaJ2": {
+    "total_messages": 102,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 102,
+    "average_messages_per_project": 102.0
+  },
+  "mmioZk9QM4P4RqoWq8MqnqJ9KL43": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "mrDc9wH5AMUfsarNPmmdSmNdvJg2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "ms96junL1GbJ1WnAhfYNcmWPbwm1": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "nE8Vd3zYTWMBybCaDNYUgLuCFnw1": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "nsnHNdAVzwQasSYzJQtVnOkfeYQ2": {
+    "total_messages": 44,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 22.0
+  },
+  "nsvdQXAYEed0INMXJcAB3j1ht312": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "nvj2VcAfZ2bow8PdYWHFiNdQl8r1": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "o388DyrmYZgCkkDPeVV0evMIyvc2": {
+    "total_messages": 198,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 128,
+    "average_messages_per_project": 66.0
+  },
+  "oIwL2FDecOVDxsZxdMFpCByZVnL2": {
+    "total_messages": 80,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 80,
+    "average_messages_per_project": 80.0
+  },
+  "oc9aJfuhZUQNiy9FM8Zi4IUV0t83": {
+    "total_messages": 68,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 68,
+    "average_messages_per_project": 68.0
+  },
+  "okmWIfuEk1T7bZlus9VMBuEzlvn2": {
+    "total_messages": 92,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 68,
+    "average_messages_per_project": 46.0
+  },
+  "pYb0C1psMjMloc6CUFowcEkdpE93": {
+    "total_messages": 48,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 48.0
+  },
+  "ppWABJF5M2b3CilAWK1Tle1RQih2": {
+    "total_messages": 62,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 58,
+    "average_messages_per_project": 31.0
+  },
+  "q7UgsnGIHdVqCb7PqNEzVjL8Ce23": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "qSLYYrzPakg6IqpYNXjud7I1mel1": {
+    "total_messages": 44,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 44,
+    "average_messages_per_project": 44.0
+  },
+  "qZonWDpqkWZcVUytV9DuULTFNH73": {
+    "total_messages": 74,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 74,
+    "average_messages_per_project": 74.0
+  },
+  "qaKXfS8kO4VwfyROfyLIog0kfKs1": {
+    "total_messages": 106,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 106,
+    "average_messages_per_project": 106.0
+  },
+  "qjpJuEudzhcy8LAF5eH1ZQeGQ8l1": {
+    "total_messages": 60,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 60,
+    "average_messages_per_project": 60.0
+  },
+  "qkFF8734cAVtfCygAFdyphv41Ee2": {
+    "total_messages": 38,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 19.0
+  },
+  "qmQ3F5WnfxgcDIJcFeEbAchoSJz2": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "qoudMvgZPebcXo8F3XwFhCn4B8B3": {
+    "total_messages": 236,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 196,
+    "average_messages_per_project": 118.0
+  },
+  "qpk19BnzyhdMSSnc76TAJFbJ0362": {
+    "total_messages": 62,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 62,
+    "average_messages_per_project": 62.0
+  },
+  "rRuFWlLtOPXwcZL4BqEOC4LIiPJ2": {
+    "total_messages": 42,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 21.0
+  },
+  "rVw77YrntvWCLUWRS1qSpJgXXiH3": {
+    "total_messages": 100,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 66,
+    "average_messages_per_project": 33.33
+  },
+  "rmv9AXAebIftLxCYH51cw9AEXZ42": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "rp6rpiQOomcB9VJwKCdiIbZ3rPW2": {
+    "total_messages": 62,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 62,
+    "average_messages_per_project": 62.0
+  },
+  "sGxcc4WUikhP8RDETXmtLxaP90q2": {
+    "total_messages": 92,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 92,
+    "average_messages_per_project": 92.0
+  },
+  "sQf0Qrx0VEUpG4VvoNNSpVpfv9t1": {
+    "total_messages": 36,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 36.0
+  },
+  "sUzTOj5rRbWPttjgVDC6nIcTjAz1": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "sglWjNmEWlcYnvBlDxdv4CabMVs2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "t5P7ApCWewTDDByrzOl1RzpLQZp1": {
+    "total_messages": 52,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 26.0
+  },
+  "tDHMgwOA54WlDBmIPoYDTGxAHgH3": {
+    "total_messages": 53,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 45,
+    "average_messages_per_project": 26.5
+  },
+  "tExrgBFvYENe4TjRC4fgN2cxscz2": {
+    "total_messages": 62,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 62,
+    "average_messages_per_project": 62.0
+  },
+  "tU1BljK59dNOEejo3vZ2N64skxn1": {
+    "total_messages": 104,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 104,
+    "average_messages_per_project": 104.0
+  },
+  "trQeuAGKzTf9OV467fMH9pop97i1": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "tuiuwjaEwvPp2kWQwvDjannIAte2": {
+    "total_messages": 86,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 84,
+    "average_messages_per_project": 43.0
+  },
+  "twkjS1wagKSn0LU9eLOftgwPVQt2": {
+    "total_messages": 104,
+    "total_projects": 6,
+    "max_messages_in_single_chat": 48,
+    "average_messages_per_project": 17.33
+  },
+  "u8qclgPuq2eS5jip8KIsWh1f8SX2": {
+    "total_messages": 42,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 42,
+    "average_messages_per_project": 42.0
+  },
+  "uBuao9MKxlVPZdXYaTHkIGQsJgP2": {
+    "total_messages": 80,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 70,
+    "average_messages_per_project": 40.0
+  },
+  "uDVad5BfEJePhLzgM3DcMTYilVX2": {
+    "total_messages": 132,
+    "total_projects": 12,
+    "max_messages_in_single_chat": 36,
+    "average_messages_per_project": 11.0
+  },
+  "uhqKz1d8zRZqsrorSajdQDMWOfQ2": {
+    "total_messages": 62,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 62,
+    "average_messages_per_project": 62.0
+  },
+  "uk6KxqpK6nN5Fp4FesaiRzgsV6s1": {
+    "total_messages": 70,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 70,
+    "average_messages_per_project": 70.0
+  },
+  "ukQx2hwaXIcdvrMaL9BFlxL47kw2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "vyjPMQRwylXu5fh956GWtVHjb1q2": {
+    "total_messages": 64,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 44,
+    "average_messages_per_project": 32.0
+  },
+  "wI6RiFIiCuRttIrqMtd6mkxHf443": {
+    "total_messages": 140,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 124,
+    "average_messages_per_project": 70.0
+  },
+  "wR0XH9MfVjaUUdthiuDw7GvwtMe2": {
+    "total_messages": 102,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 98,
+    "average_messages_per_project": 51.0
+  },
+  "wo0VOTQKy4aMYYgbxQjcL5UaBtB2": {
+    "total_messages": 32,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 32.0
+  },
+  "wyBPJhnxcTfTsEo99rXacKOzJO23": {
+    "total_messages": 46,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 46,
+    "average_messages_per_project": 46.0
+  },
+  "xJWtNI6ecXSkuFA14btoN9JxGz52": {
+    "total_messages": 36,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 32,
+    "average_messages_per_project": 18.0
+  },
+  "xyHGTlmXERc9v9Hn1Ch6wI4yMRk1": {
+    "total_messages": 144,
+    "total_projects": 4,
+    "max_messages_in_single_chat": 100,
+    "average_messages_per_project": 36.0
+  },
+  "xyfTMJQg1YVzA10lafHNdF7d3N52": {
+    "total_messages": 68,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 68,
+    "average_messages_per_project": 68.0
+  },
+  "yEi5k5tmWAPYftH3im7A1B0pPAu2": {
+    "total_messages": 80,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 80,
+    "average_messages_per_project": 80.0
+  },
+  "yUWfuEeZxwPCflRpdSesaffQsah1": {
+    "total_messages": 38,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 38,
+    "average_messages_per_project": 38.0
+  },
+  "ybxwmuZeSbNh3jcbbJ8My9dlAXJ2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "yi5gFFLT25YQsVWcVmoGIehmGcx1": {
+    "total_messages": 74,
+    "total_projects": 3,
+    "max_messages_in_single_chat": 58,
+    "average_messages_per_project": 24.67
+  },
+  "ytbtSn566raiF1RV69hS2DzdubC3": {
+    "total_messages": 41,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 37,
+    "average_messages_per_project": 20.5
+  },
+  "z118alGTx3aqJP5Q5qBdEkdWiDW2": {
+    "total_messages": 40,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 40.0
+  },
+  "zKQBupuHf1O6Md87bvRDn6eET0i2": {
+    "total_messages": 84,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 78,
+    "average_messages_per_project": 42.0
+  },
+  "zQdP44RSs0O0Pp8h7xBvK6rQG9o2": {
+    "total_messages": 34,
+    "total_projects": 1,
+    "max_messages_in_single_chat": 34,
+    "average_messages_per_project": 34.0
+  },
+  "zXQMZ0dyUUZQsaFgWe3D4EZrMne2": {
+    "total_messages": 76,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 40,
+    "average_messages_per_project": 38.0
+  },
+  "zo9i501pWdTdZ0Ioaenw9kJBUeI2": {
+    "total_messages": 268,
+    "total_projects": 2,
+    "max_messages_in_single_chat": 252,
+    "average_messages_per_project": 134.0
+  }
+}
